@@ -42,37 +42,37 @@ a good choice when a page needs multiple fonts.
 #### I.Ming CP (Traditional Chinese Serif)
 \`\`\`html
 <!-- Minified -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/guanqr/fonts@build/css/imingcp.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/suuseer/fonts@build/css/imingcp.min.css">
 
 <!-- Unminified -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/guanqr/fonts@build/css/imingcp.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/suuseer/fonts@build/css/imingcp.css">
 \`\`\`
 
 #### LXGW WenKai TC (Traditional Chinese Handwriting, Light Weight Only)
 \`\`\`html
 <!-- Minified -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/guanqr/fonts@build/css/lxgwwenkaitc.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/suuseer/fonts@build/css/lxgwwenkaitc.min.css">
 
 <!-- Unminified -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/guanqr/fonts@build/css/lxgwwenkaitc.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/suuseer/fonts@build/css/lxgwwenkaitc.css">
 \`\`\`
 
 #### Amstelvar (Latin Variable Font)
 \`\`\`html
 <!-- Minified -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/guanqr/fonts@build/css/amstelvar.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/suuseer/fonts@build/css/amstelvar.min.css">
 
 <!-- Unminified -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/guanqr/fonts@build/css/amstelvar.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/suuseer/fonts@build/css/amstelvar.css">
 \`\`\`
 
 #### JetBrains Mono (Monospace Developer Font)
 \`\`\`html
 <!-- Minified -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/guanqr/fonts@build/css/jetbrainsmono.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/suuseer/fonts@build/css/jetbrainsmono.min.css">
 
 <!-- Unminified -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/guanqr/fonts@build/css/jetbrainsmono.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/suuseer/fonts@build/css/jetbrainsmono.css">
 \`\`\`
 
 ### All Fonts (Optional)
@@ -81,10 +81,10 @@ Use this only if you need more than one font:
 
 \`\`\`html
 <!-- Minified CSS with all fonts -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/guanqr/fonts@build/css/fonts.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/suuseer/fonts@build/css/fonts.min.css">
 
 <!-- Unminified CSS with all fonts -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/guanqr/fonts@build/css/fonts.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/suuseer/fonts@build/css/fonts.css">
 \`\`\`
 
 ## Caching

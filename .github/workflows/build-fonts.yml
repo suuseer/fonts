@@ -86,7 +86,7 @@ jobs:
 
       - name: Build fonts using CLI
         env:
-          GITHUB_TOKEN: ${{ secrets.PERSONAL_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           echo "🔄 Starting font build workflow..."
           UPDATED_FONTS="${{ github.event.inputs.updated-fonts || 'all' }}"
@@ -182,7 +182,7 @@ jobs:
       - name: Incremental deploy to build branch
         uses: peaceiris/actions-gh-pages@v4.1.0
         with:
-          github_token: ${{ secrets.PERSONAL_TOKEN }}
+          github_token: ${{ github.token }}
           publish_dir: ./build
           publish_branch: build
           keep_files: true # Keep old hashed chunks for cached CSS; cleanup-build.yml prunes after retention
