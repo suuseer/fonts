@@ -1,0 +1,80 @@
+name: Cleanup Orphan Font Chunks
+
+on:
+  schedule:
+    # Daily at 04:17 UTC: jsDelivr blocks GitHub packages over 50 MB, so stale
+    # chunks must not linger for a month between cleanups
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+    inputs:
+      retention-days:
+        description: 'Keep unreferenced WOFF2 files newer than this many days (CSS/URLs are cached for up to 7 days)'
+        required: false
+        default: '8'
+        type: string
+
+concurrency:
+  group: fonts-build
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v7
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+
+      - name: Checkout build branch
+        uses: actions/checkout@v7
+        with:
+          ref: build
+          path: build-branch
+          fetch-depth: 0
+
+      - name: Prune orphan chunks
+        env:
+          RETENTION_DAYS: ${{ github.event.inputs.retention-days || '8' }}
+        run: |
+          set -eu
+          node scripts/prune-orphan-chunks.mjs \
+            --build-dir build-branch \
+            --retention-days "$RETENTION_DAYS" \
+            --apply
+
+      - name: Commit and push cleanup
+        working-directory: build-branch
+        run: |
+          set -eu
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+
+          git add -A
+          if git diff --staged --quiet; then
+            echo "No orphan chunks to remove"
+          else
+            git commit -m "Prune orphan font chunks - $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            git push origin build
+            echo "✅ Orphan chunks pruned"
+          fi
+
+      - name: Check build branch size
+        working-directory: build-branch
+        run: |
+          set -eu
+          # jsDelivr refuses GitHub packages over 50 MB. Keep headroom so old
+          # and new chunks of an upgraded font can coexist during retention.
+          total=$(git ls-tree -r -l HEAD | awk '{sum += $4} END {print sum + 0}')
+          limit=$((45 * 1024 * 1024))
+          echo "build branch size: ${total} bytes (limit ${limit} bytes)"
+          if [ "$total" -gt "$limit" ]; then
+            echo "::error::build branch exceeds 45 MB; jsDelivr blocks GitHub packages over 50 MB. Prune more aggressively, split fonts, or request a package size increase."
+            exit 1
+          fi
