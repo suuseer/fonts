@@ -9,8 +9,8 @@ Python 3 and pip are required. On Windows the runner detects `python` or `py`; t
 ## Available Scripts
 
 ### iming-halt-fix.py
-**Purpose**: Fix GPOS halt feature for I.MingCP specific characters  
-**Target Fonts**: I.MingCP (`imingcp`)  
+**Purpose**: Fix GPOS halt feature for I.Ming specific characters  
+**Target Fonts**: I.Ming (`imingcp`)  
 **Dependencies**: fonttools  
 **Description**: Removes specific glyphs from the 'halt' feature in GPOS table to fix rendering issues
 

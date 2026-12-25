@@ -28,9 +28,9 @@ export class FontEditor extends BaseService implements IFontEditor {
         {
           name: 'iming-halt-fix',
           path: 'scripts/iming-halt-fix.py',
-          description: 'Fix GPOS halt feature for I.MingCP specific characters',
+          description: 'Fix GPOS halt feature for I.Ming specific characters',
           requiredPackages: ['fonttools'],
-          targetFonts: ['imingcp'], // Specific to I.MingCP font
+          targetFonts: ['imingcp'], // Specific to the I.Ming font entry
           enabled: true,
         },
         {

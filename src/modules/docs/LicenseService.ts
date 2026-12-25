@@ -141,6 +141,8 @@ export class LicenseService extends BaseService {
    */
   private getDescription(fontConfig: FontConfig): string {
     const descriptions: Record<string, string> = {
+      iming:
+        'A high-quality Traditional Chinese serif font based on Mincho style',
       imingcp:
         'A high-quality Traditional Chinese serif font based on Mincho style',
       lxgwwenkaitc:

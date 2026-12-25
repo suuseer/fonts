@@ -2,14 +2,23 @@
 import type { FontConfig } from '@/types/config.js';
 
 export const chineseFonts: Record<string, FontConfig> = {
+  /**
+   * I.Ming (one-dot Ming, standard punctuation build).
+   *
+   * Upstream ships two otherwise identical TTFs: `I.MingCP-*.ttf` centres
+   * full-width punctuation inside the em box, while `I.Ming-*.ttf` places it
+   * at the lower-left as in traditional Chinese typography. We download the
+   * standard `I.Ming-*.ttf` and expose it as the 'I.Ming' CSS family. The
+   * `imingcp` font ID is kept so the existing CDN URLs keep working.
+   */
   imingcp: {
-    name: 'I.MingCP',
-    displayName: 'I.MingCP',
+    name: 'I.Ming',
+    displayName: 'I.Ming',
     source: {
       type: 'github-release',
       owner: 'ichitenfont',
       repo: 'I.Ming',
-      filePattern: 'I.MingCP-{version}.ttf',
+      filePattern: 'I.Ming-{version}.ttf',
       url: 'https://github.com/ichitenfont/I.Ming',
     },
     license: {

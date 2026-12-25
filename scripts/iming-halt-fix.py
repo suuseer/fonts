@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-I.MingCP GPOS Halt Feature Fix Script
+I.Ming GPOS Halt Feature Fix Script
 
 Removes specific glyphs from the 'halt' feature in GPOS table to fix rendering issues.
-Specifically targets the '！' character in I.MingCP font.
+Specifically targets the '！' character in the I.Ming font (imingcp entry).
 """
 
 from fontTools.ttLib import TTFont
