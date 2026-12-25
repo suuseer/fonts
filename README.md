@@ -1,6 +1,6 @@
 # Web Font CDN
 
-Generated on: 2026-12-24T14:00:26.119Z
+Generated on: 2026-12-25T13:46:27.419Z
 Source: [guanqr/fonts](https://github.com/guanqr/fonts)
 
 ## Quick Start
@@ -11,7 +11,8 @@ a good choice when a page needs multiple fonts.
 
 ### Recommended: Individual Fonts
 
-#### I.Ming CP (Traditional Chinese Serif)
+#### I.Ming (Traditional Chinese Serif)
+<!-- Standard I.Ming build: full-width punctuation sits at the lower-left. -->
 ```html
 <!-- Minified -->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/suuseer/fonts@build/css/imingcp.min.css">
@@ -72,7 +73,7 @@ After including the CSS files, you can use the fonts in your stylesheets:
 ```css
 /* Traditional Chinese Serif */
 .serif-text {
-  font-family: 'I.MingCP', serif;
+  font-family: 'I.Ming', serif;
 }
 
 /* Traditional Chinese Handwriting */
@@ -100,8 +101,8 @@ After including the CSS files, you can use the fonts in your stylesheets:
 css/                   # CSS files with @font-face declarations
 ├── fonts.css         # All fonts (unminified)
 ├── fonts.min.css     # All fonts (minified)
-├── imingcp.css       # I.Ming CP (unminified)
-├── imingcp.min.css   # I.Ming CP (minified)
+├── imingcp.css       # I.Ming (unminified)
+├── imingcp.min.css   # I.Ming (minified)
 ├── lxgwwenkaitc.css  # LXGW WenKai TC (unminified)
 ├── lxgwwenkaitc.min.css # LXGW WenKai TC (minified)
 ├── amstelvar.css     # Amstelvar (unminified)
@@ -110,7 +111,7 @@ css/                   # CSS files with @font-face declarations
 └── jetbrainsmono.min.css  # JetBrains Mono (minified)
 
 fonts/                # Font files (.woff2 format)
-├── imingcp/          # I.Ming CP chunks
+├── imingcp/          # I.Ming chunks
 ├── lxgwwenkaitc/     # LXGW WenKai TC chunks
 ├── amstelvar/        # Amstelvar chunks
 └── jetbrainsmono/    # JetBrains Mono chunks

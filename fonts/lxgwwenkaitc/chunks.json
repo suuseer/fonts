@@ -1,7 +1,7 @@
 {
   "fontId": "lxgwwenkaitc",
   "displayName": "LXGW WenKai TC",
-  "generatedAt": "2026-12-24T14:00:20.424Z",
+  "generatedAt": "2026-12-25T13:46:19.665Z",
   "chunks": [
     {
       "chunkIndex": 0,
@@ -7928,7 +7928,7 @@
       "chunkIndex": 88,
       "filename": "88-25a5311f6b.woff2",
       "style": "regular",
-      "size": 24,
+      "size": 23,
       "unicodeRanges": [
         "U+5074",
         "U+511F",
@@ -18866,5 +18866,5 @@
     }
   ],
   "totalChunks": 257,
-  "totalSize": 9783
+  "totalSize": 9782
 }

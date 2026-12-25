@@ -1,19 +1,19 @@
 {
-  "buildDate": "2026-12-24T14:00:26Z",
-  "buildId": "51599824480",
-  "commit": "acb3617cefe934302d1b36bddc2fafecafb02ff5",
+  "buildDate": "2026-12-25T13:46:27Z",
+  "buildId": "51794460687",
+  "commit": "30a446c42f760664433a895eeb033f3ac0da6c26",
   "buildType": "full",
   "updatedFonts": "all",
   "processedFonts": "all",
   "fonts": {
   "imingcp": {
-    "name": "I.MingCP",
-    "displayName": "I.MingCP",
+    "name": "I.Ming",
+    "displayName": "I.Ming",
     "source": {
       "type": "github-release",
       "owner": "ichitenfont",
       "repo": "I.Ming",
-      "filePattern": "I.MingCP-{version}.ttf",
+      "filePattern": "I.Ming-{version}.ttf",
       "url": "https://github.com/ichitenfont/I.Ming"
     },
     "license": {
