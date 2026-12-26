@@ -10,6 +10,10 @@ export const chineseFonts: Record<string, FontConfig> = {
    * at the lower-left as in traditional Chinese typography. We download the
    * standard `I.Ming-*.ttf` and expose it as the 'I.Ming' CSS family. The
    * `imingcp` font ID is kept so the existing CDN URLs keep working.
+   *
+   * The build also runs `scripts/iming-charset-limit.py`, which trims rare
+   * ideographs and keeps only GB2312 + Big5 Level 1 (plus all non-ideograph
+   * characters), keeping the CSS at ~100 `@font-face` rules instead of ~350.
    */
   imingcp: {
     name: 'I.Ming',

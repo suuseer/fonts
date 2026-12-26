@@ -34,6 +34,14 @@ export class FontEditor extends BaseService implements IFontEditor {
           enabled: true,
         },
         {
+          name: 'iming-charset-limit',
+          path: 'scripts/iming-charset-limit.py',
+          description: 'Limit I.Ming ideographs to GB2312 + Big5 Level 1 to shrink CSS and chunk count',
+          requiredPackages: ['fonttools'],
+          targetFonts: ['imingcp'], // Specific to the I.Ming font entry
+          enabled: true,
+        },
+        {
           name: 'lxgw-halt-fix',
           path: 'scripts/lxgw-halt-fix.py',
           description: 'Fix GPOS halt feature for LXGW WenKai TC punctuation',

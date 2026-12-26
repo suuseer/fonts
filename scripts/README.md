@@ -14,6 +14,12 @@ Python 3 and pip are required. On Windows the runner detects `python` or `py`; t
 **Dependencies**: fonttools  
 **Description**: Removes specific glyphs from the 'halt' feature in GPOS table to fix rendering issues
 
+### iming-charset-limit.py
+**Purpose**: Limit I.Ming to the ideographs a Chinese blog actually needs  
+**Target Fonts**: I.Ming (`imingcp`)  
+**Dependencies**: fonttools  
+**Description**: Drops CJK ideographs outside GB2312 hanzi (6,763 simplified) and Big5 Level 1 (5,401 traditional) while keeping every non-ideograph code point (Latin, punctuation, symbols, kana, ...). Cuts the generated CSS from ~353 to ~104 `@font-face` rules (~256 KB → ~82 KB raw, ~27 KB gzip) and ~15.4 MB → ~2.9 MB of chunks; characters outside the set fall back to the CSS serif stack.
+
 ### lxgw-halt-fix.py
 **Purpose**: Fix GPOS halt feature for LXGW WenKai TC punctuation  
 **Target Fonts**: LXGW WenKai TC (`lxgwwenkaitc`)  

@@ -41,7 +41,7 @@ Automated web font subsetting workflow with chunked loading for optimal performa
 
 [![](https://data.jsdelivr.com/v1/package/gh/suuseer/fonts/badge)](https://www.jsdelivr.com/package/gh/suuseer/fonts) [![](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdata.jsdelivr.com%2Fv1%2Fstats%2Fpackages%2Fgh%2Fsuuseer%2Ffonts%40build%2Ffiles&query=%24%5B0%5D%5B'hits'%5D%5B'total'%5D&suffix=%20hits%2Fmonth&style=flat-square&label=fonts.min.css&labelColor=555&color=ff5627)](https://data.jsdelivr.com/v1/stats/packages/gh/suuseer/fonts@build/files)
 
-For best performance, load only the font stylesheet you use. The Chinese font stylesheets contain hundreds of `@font-face` rules (I.Ming is currently about 253 KB and LXGW WenKai TC about 173 KB minified; all four are about 443 KB together). The unified stylesheet imports all of them.
+For best performance, load only the font stylesheet you use. The Chinese font stylesheets contain many `@font-face` rules (I.Ming is currently about 80 KB with ~104 rules and LXGW WenKai TC about 173 KB minified; all four are about 270 KB together). The unified stylesheet imports all of them.
 
 ```html
 <!-- Individual fonts (recommended) -->
