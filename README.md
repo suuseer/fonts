@@ -1,6 +1,6 @@
 # Web Font CDN
 
-Generated on: 2026-12-25T13:46:27.419Z
+Generated on: 2026-12-26T09:45:10.811Z
 Source: [guanqr/fonts](https://github.com/guanqr/fonts)
 
 ## Quick Start
